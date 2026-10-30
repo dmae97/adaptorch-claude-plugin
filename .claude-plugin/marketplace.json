@@ -1,0 +1,8 @@
+{
+  "name": "adaptorch",
+  "description": "AdaptOrch hosted-service client and public usage skill for Claude Code",
+  "owner": {"name": "ClassicMate", "url": "https://adaptorch.com"},
+  "plugins": [
+    {"name": "adaptorch", "source": "./", "description": "Run hosted AdaptOrch tasks and inspect run receipts, artifacts and usage."}
+  ]
+}
