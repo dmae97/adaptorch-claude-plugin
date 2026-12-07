@@ -32,9 +32,7 @@ https://adaptorch.com/app/api-keys. In Claude Code, run
   store and passed only to the MCP process environment. Never paste keys into chat,
   tool arguments, committed files or screenshots.
 
-A service key is not a model-provider key. Each submitted run counts against the AdaptOrch
-plan, and model tokens are billed separately by the provider. Plans and current limits:
-https://adaptorch.com/pricing.
+A service key is not a model-provider key. **Free** (`$0`, no credit card) includes 30 Zero-Source local receipts/month; paid hosted plans (**Plus** `$19`/mo · **Pro** `$39`/mo · **Team** `$79`/mo) start with a **14-day free trial** and 15% annual savings. Each submitted hosted run counts against the AdaptOrch plan, and optional BYOK model tokens are billed separately by the provider. Plans and current limits: https://adaptorch.com/pricing and https://adaptorch.com/pricing.txt.
 
 ## What it runs
 
@@ -81,9 +79,13 @@ It adds no hooks, scans no local files and never starts a model run without a us
 Do not submit secrets or sensitive personal data in task content.
 
 [Connection documentation](https://adaptorch.com/mcp-docs),
+[Claude Code Review vs AdaptOrch](https://adaptorch.com/compare/adaptorch-vs-claude-code-review/),
+[AI PR review tools hub](https://adaptorch.com/compare/ai-pr-review-tools/),
+[llms.txt](https://adaptorch.com/llms.txt),
+[AI catalog](https://adaptorch.com/.well-known/ai-catalog.json),
 [privacy and deletion requests](https://adaptorch.com/privacy),
 [retention](https://adaptorch.com/data-retention),
-[terms](https://adaptorch.com/terms). Support and security: ingeng2004@gmail.com.
+[terms](https://adaptorch.com/terms). Support: support@classicmate.app (security: security@classicmate.app, [support portal](https://adaptorch.com/support)).
 
 ## Troubleshooting
 
