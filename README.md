@@ -14,6 +14,9 @@ claude plugin marketplace add dmae97/adaptorch-claude-plugin
 claude plugin install adaptorch@adaptorch
 ```
 
+The plugin in [Adaptorch-MCP](https://github.com/dmae97/Adaptorch-MCP) uses the same
+marketplace name, `adaptorch`. Add only one of the two.
+
 This repository is an independently hosted marketplace. An Anthropic directory listing
 requires separate review and approval; these instructions do not imply endorsement.
 
@@ -28,9 +31,10 @@ https://adaptorch.com/app/api-keys. In Claude Code, run
 - **Model provider**, **Provider model ID** and **Model-provider API key** are needed
   together for model execution. Use the provider and model identifiers from your
   AdaptOrch dashboard. Leave all three empty for account and existing-run queries.
-- Keys are sensitive plugin options, stored by Claude Code in its secure credential
-  store and passed only to the MCP process environment. Never paste keys into chat,
-  tool arguments, committed files or screenshots.
+- Keys are sensitive plugin options. Claude Code keeps them in the macOS Keychain, or on
+  other systems in `~/.claude/.credentials.json`, a plain-text file that only your user
+  can read. It passes them only to the MCP process environment. Never paste keys into
+  chat, tool arguments, committed files or screenshots.
 
 A service key is not a model-provider key. The Free plan covers 30 hosted runs a month and needs no credit card. Each submitted run counts against your plan, and your provider bills model tokens separately. See the [current plans and trial terms](https://adaptorch.com/pricing.txt).
 
@@ -44,7 +48,7 @@ uvx --python 3.12 --from "adaptorch-mcp==0.6.0" adaptorch-mcp-client --transport
 
 `uvx` downloads the pinned public client from PyPI, resolves its dependencies and, if
 necessary, downloads Python 3.12. No orchestration runs on your machine. The client uses
-the `remote` exposure profile and sends tool calls to `https://adaptorch.com/mcp`.
+the `remote` exposure profile and sends tool calls to `https://adaptorch.com/v1/mcp`.
 It does not install or import the private engine.
 
 The nine documented tools are `adaptorch_run`, `adaptorch_get_run`, `adaptorch_list_runs`,
@@ -97,6 +101,8 @@ Do not submit secrets or sensitive personal data in task content.
 - Key not configured or HTTP 401: configure the service key and reload the plugin.
 - Provider configuration error: set provider, model and key together, or clear all three
   for read-only use. Do not put keys in prompts.
+- `Remote MCP request failed` about 10 seconds after a submission: the client stopped
+  waiting, but the run may have started. Check your recent runs before you submit again.
 - Quota exceeded: check usage and the pricing page instead of retrying a run.
 
 ## Maintainer checks
