@@ -32,7 +32,7 @@ https://adaptorch.com/app/api-keys. In Claude Code, run
   store and passed only to the MCP process environment. Never paste keys into chat,
   tool arguments, committed files or screenshots.
 
-A service key is not a model-provider key. **Free** (`$0`, no credit card) includes 30 Zero-Source local receipts/month; paid hosted plans (**Plus** `$19`/mo · **Pro** `$39`/mo · **Team** `$79`/mo) start with a **14-day free trial** and 15% annual savings. Each submitted hosted run counts against the AdaptOrch plan, and optional BYOK model tokens are billed separately by the provider. Plans and current limits: https://adaptorch.com/app/pricing and https://adaptorch.com/pricing.txt.
+A service key is not a model-provider key. The Free plan covers 30 hosted runs a month and needs no credit card. Each submitted run counts against your plan, and your provider bills model tokens separately. See the [current plans and trial terms](https://adaptorch.com/pricing.txt).
 
 ## What it runs
 
