@@ -107,4 +107,8 @@ claude plugin validate --strict .
 ```
 
 `.claude-plugin/icon.png` is a 512 px rendering of the existing AdaptOrch website favicon
-at https://adaptorch.com/favicon.svg. License: see [LICENSE](LICENSE).
+at https://adaptorch.com/favicon.svg.
+
+## License
+
+Proprietary. Copyright (c) 2026 ClassicMate. All rights reserved. See [LICENSE](LICENSE).
