@@ -72,6 +72,13 @@ class PluginTests(unittest.TestCase):
         self.assertTrue(512 <= width <= 2048)
         self.assertLess(len(image), 2 * 1024 * 1024)
 
+    def test_skill_readme_and_license_name_the_copyright_holder(self):
+        notice = "Copyright (c) 2026 ClassicMate"
+        skill = (ROOT / "skills/adaptorch/SKILL.md").read_text()
+        self.assertIn("\nlicense: Proprietary. " + notice, skill.split("\n---\n")[0])
+        self.assertIn(notice, (ROOT / "README.md").read_text())
+        self.assertIn(notice, (ROOT / "LICENSE").read_text())
+
     def test_skill_requires_user_authorization_and_never_requests_chat_keys(self):
         skill = (ROOT / "skills/adaptorch/SKILL.md").read_text()
         self.assertTrue(skill.startswith("---\nname: adaptorch\n"))
